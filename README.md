@@ -31,6 +31,8 @@ I am a dedicated **Backend Software Developer** and **IT Infrastructure Student*
   </a>
   <br />
   <a href="https://devabdallahahmed.github.io/abdallah-portfolio/"><b>devabdallahahmed.github.io/abdallah-portfolio</b></a>
+  <br /><br />
+  <a href="https://devabdallahahmed.github.io/abdallah-portfolio/cv/"><b>📄 Download my CV</b></a>
 </div>
 
 ---
