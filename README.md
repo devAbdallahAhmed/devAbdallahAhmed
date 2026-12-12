@@ -23,6 +23,18 @@ I am a dedicated **Backend Software Developer** and **IT Infrastructure Student*
 
 ---
 
+## 🌐 Portfolio
+
+<div align="center">
+  <a href="https://devabdallahahmed.github.io/abdallah-portfolio/">
+    <img src="assets/portfolio-preview.svg" width="480" alt="Abdallah Ahmed — Backend Developer portfolio" />
+  </a>
+  <br />
+  <a href="https://devabdallahahmed.github.io/abdallah-portfolio/"><b>devabdallahahmed.github.io/abdallah-portfolio</b></a>
+</div>
+
+---
+
 ## 🛠️ Tech Stack & Tools
 
 ### 🌐 Backend & Core
